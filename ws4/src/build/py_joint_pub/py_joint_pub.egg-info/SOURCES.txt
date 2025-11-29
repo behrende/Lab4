@@ -10,6 +10,7 @@ py_joint_pub.egg-info/entry_points.txt
 py_joint_pub.egg-info/requires.txt
 py_joint_pub.egg-info/top_level.txt
 py_joint_pub.egg-info/zip-safe
+resource/epbehren.csv
 resource/ldihel.csv
 resource/ldihel_bonus.csv
 resource/py_joint_pub

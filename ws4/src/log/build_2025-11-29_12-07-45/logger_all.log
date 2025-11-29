@@ -1,0 +1,340 @@
+[0.160s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.161s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x776d0ed578e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x776d0ee9cf10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x776d0ee9cf10>>, mixin_verb=('build',))
+[0.526s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.526s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.527s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extensions ['ignore', 'ignore_ament_install']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extension 'ignore'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extension 'ignore_ament_install'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extensions ['colcon_pkg']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extension 'colcon_pkg'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extensions ['colcon_meta']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extension 'colcon_meta'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extensions ['ros']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(Universal_Robots_ROS2_Description) by extension 'ros'
+[0.553s] DEBUG:colcon.colcon_core.package_identification:Package 'Universal_Robots_ROS2_Description' with type 'ros.ament_cmake' and name 'ur_description'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extensions ['ignore', 'ignore_ament_install']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extension 'ignore'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extension 'ignore_ament_install'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extensions ['colcon_pkg']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extension 'colcon_pkg'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extensions ['colcon_meta']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extension 'colcon_meta'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extensions ['ros']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(msee22_description) by extension 'ros'
+[0.556s] DEBUG:colcon.colcon_core.package_identification:Package 'msee22_description' with type 'ros.ament_python' and name 'msee22_description'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extensions ['ignore', 'ignore_ament_install']
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extension 'ignore'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extension 'ignore_ament_install'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extensions ['colcon_pkg']
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extension 'colcon_pkg'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extensions ['colcon_meta']
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extension 'colcon_meta'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extensions ['ros']
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(py_joint_pub) by extension 'ros'
+[0.557s] DEBUG:colcon.colcon_core.package_identification:Package 'py_joint_pub' with type 'ros.ament_python' and name 'py_joint_pub'
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extensions ['ignore', 'ignore_ament_install']
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extension 'ignore'
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extension 'ignore_ament_install'
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extensions ['colcon_pkg']
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extension 'colcon_pkg'
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extensions ['colcon_meta']
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extension 'colcon_meta'
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extensions ['ros']
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(table_description) by extension 'ros'
+[0.559s] DEBUG:colcon.colcon_core.package_identification:Package 'table_description' with type 'ros.ament_python' and name 'table_description'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extensions ['ignore', 'ignore_ament_install']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extension 'ignore'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extension 'ignore_ament_install'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extensions ['colcon_pkg']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extension 'colcon_pkg'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extensions ['colcon_meta']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extension 'colcon_meta'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extensions ['ros']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(wall_description) by extension 'ros'
+[0.560s] DEBUG:colcon.colcon_core.package_identification:Package 'wall_description' with type 'ros.ament_python' and name 'wall_description'
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.588s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.588s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.591s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 274 installed packages in /opt/ros/humble
+[0.594s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.644s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_args' from command line to 'None'
+[0.644s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_target' from command line to 'None'
+[0.644s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.644s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.644s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.644s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.644s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'msee22_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.645s] DEBUG:colcon.colcon_core.verb:Building package 'msee22_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description', 'merge_install': False, 'path': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/msee22_description', 'symlink_install': True, 'test_result_base': None}
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_args' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_target' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_clean_first' from command line to 'False'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'cmake_force_configure' from command line to 'False'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'ament_cmake_args' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'py_joint_pub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.645s] DEBUG:colcon.colcon_core.verb:Building package 'py_joint_pub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub', 'merge_install': False, 'path': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/py_joint_pub', 'symlink_install': True, 'test_result_base': None}
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_target' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'table_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.646s] DEBUG:colcon.colcon_core.verb:Building package 'table_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description', 'merge_install': False, 'path': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/table_description', 'symlink_install': True, 'test_result_base': None}
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.647s] DEBUG:colcon.colcon_core.verb:Building package 'ur_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description', 'merge_install': False, 'path': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/Universal_Robots_ROS2_Description', 'symlink_install': True, 'test_result_base': None}
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_target' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'wall_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.648s] DEBUG:colcon.colcon_core.verb:Building package 'wall_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description', 'merge_install': False, 'path': '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/wall_description', 'symlink_install': True, 'test_result_base': None}
+[0.648s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.649s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.650s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/msee22_description' with build type 'ament_python'
+[0.650s] Level 1:colcon.colcon_core.shell:create_environment_hook('msee22_description', 'ament_prefix_path')
+[0.652s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/hook/ament_prefix_path.ps1'
+[0.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/hook/ament_prefix_path.dsv'
+[0.654s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/hook/ament_prefix_path.sh'
+[0.655s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.655s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.658s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/py_joint_pub' with build type 'ament_python'
+[0.658s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_joint_pub', 'ament_prefix_path')
+[0.659s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/hook/ament_prefix_path.ps1'
+[0.659s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/hook/ament_prefix_path.dsv'
+[0.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/hook/ament_prefix_path.sh'
+[0.661s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.661s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.664s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/table_description' with build type 'ament_python'
+[0.664s] Level 1:colcon.colcon_core.shell:create_environment_hook('table_description', 'ament_prefix_path')
+[0.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/hook/ament_prefix_path.ps1'
+[0.667s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/hook/ament_prefix_path.dsv'
+[0.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/hook/ament_prefix_path.sh'
+[0.669s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.669s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.672s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/Universal_Robots_ROS2_Description' with build type 'ament_cmake'
+[0.672s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/Universal_Robots_ROS2_Description'
+[0.672s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.672s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.676s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/wall_description' with build type 'ament_python'
+[0.676s] Level 1:colcon.colcon_core.shell:create_environment_hook('wall_description', 'ament_prefix_path')
+[0.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/hook/ament_prefix_path.ps1'
+[0.678s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/hook/ament_prefix_path.dsv'
+[0.678s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/hook/ament_prefix_path.sh'
+[0.680s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.680s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.271s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/msee22_description'
+[1.271s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.271s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.875s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/py_joint_pub'
+[1.875s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.876s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.419s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/table_description'
+[2.420s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.420s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.431s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description -- -j8 -l8
+[3.019s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/wall_description'
+[3.020s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.020s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.032s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description -- -j8 -l8
+[3.049s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description
+[3.154s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[3.155s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description
+[3.160s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description' for CMake module files
+[3.161s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description' for CMake config files
+[3.162s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[3.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[3.164s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[3.164s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[3.165s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/bin'
+[3.166s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/lib/pkgconfig/ur_description.pc'
+[3.166s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/lib/python3.10/site-packages'
+[3.167s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/bin'
+[3.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.ps1'
+[3.170s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.dsv'
+[3.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.sh'
+[3.173s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.bash'
+[3.175s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.zsh'
+[3.176s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/colcon-core/packages/ur_description)
+[3.177s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[3.178s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description' for CMake module files
+[3.179s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description' for CMake config files
+[3.180s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[3.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[3.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[3.182s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[3.183s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/bin'
+[3.183s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/lib/pkgconfig/ur_description.pc'
+[3.184s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/lib/python3.10/site-packages'
+[3.185s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/bin'
+[3.185s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.ps1'
+[3.186s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.dsv'
+[3.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.sh'
+[3.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.bash'
+[3.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/ur_description/package.zsh'
+[3.190s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/ur_description/share/colcon-core/packages/ur_description)
+[4.078s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/build --no-deps symlink_data
+[4.103s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/build --no-deps symlink_data
+[4.212s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/build --no-deps symlink_data
+[4.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/build --no-deps symlink_data
+[5.439s] Level 1:colcon.colcon_core.shell:create_environment_hook('table_description', 'pythonpath_develop')
+[5.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/share/table_description/hook/pythonpath_develop.ps1'
+[5.440s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/build --no-deps symlink_data
+[5.442s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/share/table_description/hook/pythonpath_develop.dsv'
+[5.444s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/share/table_description/hook/pythonpath_develop.sh'
+[5.445s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description' for CMake module files
+[5.446s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description' for CMake config files
+[5.447s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib'
+[5.447s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/bin'
+[5.447s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib/pkgconfig/table_description.pc'
+[5.448s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib/python3.10/site-packages'
+[5.448s] Level 1:colcon.colcon_core.shell:create_environment_hook('table_description', 'pythonpath')
+[5.448s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/hook/pythonpath.ps1'
+[5.449s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/hook/pythonpath.dsv'
+[5.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/hook/pythonpath.sh'
+[5.451s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/bin'
+[5.451s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(table_description)
+[5.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/package.ps1'
+[5.453s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/package.dsv'
+[5.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/package.sh'
+[5.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/package.bash'
+[5.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/table_description/package.zsh'
+[5.456s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/share/colcon-core/packages/table_description)
+[5.457s] Level 1:colcon.colcon_core.shell:create_environment_hook('msee22_description', 'pythonpath_develop')
+[5.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/share/msee22_description/hook/pythonpath_develop.ps1'
+[5.460s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/build --no-deps symlink_data
+[5.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/share/msee22_description/hook/pythonpath_develop.dsv'
+[5.461s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/share/msee22_description/hook/pythonpath_develop.sh'
+[5.462s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description' for CMake module files
+[5.463s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description' for CMake config files
+[5.465s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib'
+[5.466s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/bin'
+[5.466s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib/pkgconfig/msee22_description.pc'
+[5.466s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib/python3.10/site-packages'
+[5.466s] Level 1:colcon.colcon_core.shell:create_environment_hook('msee22_description', 'pythonpath')
+[5.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/hook/pythonpath.ps1'
+[5.467s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/hook/pythonpath.dsv'
+[5.468s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/hook/pythonpath.sh'
+[5.469s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/bin'
+[5.469s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(msee22_description)
+[5.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/package.ps1'
+[5.471s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/package.dsv'
+[5.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/package.sh'
+[5.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/package.bash'
+[5.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/package.zsh'
+[5.473s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/colcon-core/packages/msee22_description)
+[5.625s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_joint_pub', 'pythonpath_develop')
+[5.626s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/share/py_joint_pub/hook/pythonpath_develop.ps1'
+[5.626s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/build --no-deps symlink_data
+[5.627s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/share/py_joint_pub/hook/pythonpath_develop.dsv'
+[5.628s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/share/py_joint_pub/hook/pythonpath_develop.sh'
+[5.629s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub' for CMake module files
+[5.630s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub' for CMake config files
+[5.631s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib'
+[5.631s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/bin'
+[5.632s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/pkgconfig/py_joint_pub.pc'
+[5.632s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/python3.10/site-packages'
+[5.632s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_joint_pub', 'pythonpath')
+[5.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/hook/pythonpath.ps1'
+[5.634s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/hook/pythonpath.dsv'
+[5.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/hook/pythonpath.sh'
+[5.636s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/bin'
+[5.636s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(py_joint_pub)
+[5.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/package.ps1'
+[5.638s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/package.dsv'
+[5.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/package.sh'
+[5.640s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/package.bash'
+[5.640s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub/package.zsh'
+[5.641s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/colcon-core/packages/py_joint_pub)
+[5.649s] Level 1:colcon.colcon_core.shell:create_environment_hook('wall_description', 'pythonpath_develop')
+[5.650s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/share/wall_description/hook/pythonpath_develop.ps1'
+[5.651s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/build --no-deps symlink_data
+[5.651s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/share/wall_description/hook/pythonpath_develop.dsv'
+[5.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/share/wall_description/hook/pythonpath_develop.sh'
+[5.653s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description' for CMake module files
+[5.654s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description' for CMake config files
+[5.655s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib'
+[5.655s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/bin'
+[5.655s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib/pkgconfig/wall_description.pc'
+[5.656s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib/python3.10/site-packages'
+[5.656s] Level 1:colcon.colcon_core.shell:create_environment_hook('wall_description', 'pythonpath')
+[5.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/hook/pythonpath.ps1'
+[5.657s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/hook/pythonpath.dsv'
+[5.658s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/hook/pythonpath.sh'
+[5.659s] Level 1:colcon.colcon_core.environment:checking '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/bin'
+[5.659s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wall_description)
+[5.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/package.ps1'
+[5.661s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/package.dsv'
+[5.662s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/package.sh'
+[5.663s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/package.bash'
+[5.663s] INFO:colcon.colcon_core.shell:Creating package script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/wall_description/package.zsh'
+[5.664s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/share/colcon-core/packages/wall_description)
+[5.664s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.665s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.665s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[5.665s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.678s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.679s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.679s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[5.715s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.717s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/local_setup.ps1'
+[5.721s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/_local_setup_util_ps1.py'
+[5.728s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/setup.ps1'
+[5.732s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/local_setup.sh'
+[5.735s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/_local_setup_util_sh.py'
+[5.738s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/setup.sh'
+[5.742s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/local_setup.bash'
+[5.744s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/setup.bash'
+[5.749s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/local_setup.zsh'
+[5.751s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/setup.zsh'

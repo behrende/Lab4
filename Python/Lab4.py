@@ -580,16 +580,26 @@ def main():
     ### Step 1: Trajectory Generation
 
     # TODO: replace T, xd, yd with your our lissajous curve
-    T = 2*np.pi
-    t = np.linspace(0, T, 100)
+    T = np.pi
+    t = np.linspace(-T, 0, 100)
 
-    A = 0.16
-    B = 0.05
-    a = 1
-    b = 2
+    radius = 0.15
+
+    #Spiral Smiley Face Lissajous
+
+    xd_smile = radius * np.cos(t)
+    yd_smile = -0.1+ radius * (np.sin(t))
+
+    #Spiral Eyes
+    theta = np.linspace(0,4*T,100)
+    R_Theta = 0.01*theta
+    xd_eye = R_Theta * np.cos(theta) + (0.2)*theta
+    yd_eye = R_Theta * np.sin(theta) + (0.2)*theta
     
-    xd = A*np.sin(a*t)
-    yd = B*np.sin(b*t)
+    xd = np.concatenate([xd_smile,xd_eye,-xd_eye])
+    yd = np.concatenate([yd_smile,yd_eye,yd_eye])
+
+
     # calculate the arc length
     d = 0
     for i in range(1, len(t)):
@@ -601,14 +611,12 @@ def main():
     # calculate average velocity
     c = d/tfinal
 
-
+    
     # forward euler to calculate alpha
     dt = 0.002
     t = np.arange(0, tfinal, dt)
     alpha = np.zeros(len(t))
     for i in range(1,len(t)):
-        dx_a = A*a*np.cos(a*alpha[i-1])
-        dy_a = B*b*np.cos(b*alpha[i-1])
         v_alpha = np.sqrt(dx_a**2 + dy_a**2)
     
         v_desired = c*trapezoid(t[i-1],tfinal, 0.1*tfinal)

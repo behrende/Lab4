@@ -1,0 +1,15 @@
+[3.560s] Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/build --no-deps symlink_data
+[4.290s] running develop
+[4.747s] running egg_info
+[4.787s] writing wall_description.egg-info/PKG-INFO
+[4.788s] writing dependency_links to wall_description.egg-info/dependency_links.txt
+[4.788s] writing requirements to wall_description.egg-info/requires.txt
+[4.788s] writing top-level names to wall_description.egg-info/top_level.txt
+[4.849s] reading manifest file 'wall_description.egg-info/SOURCES.txt'
+[4.850s] writing manifest file 'wall_description.egg-info/SOURCES.txt'
+[4.882s] running build_ext
+[4.882s] Creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib/python3.10/site-packages/wall-description.egg-link (link to .)
+[4.883s] 
+[4.883s] Installed /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description
+[4.884s] running symlink_data
+[4.974s] Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/wall_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/wall_description/build --no-deps symlink_data

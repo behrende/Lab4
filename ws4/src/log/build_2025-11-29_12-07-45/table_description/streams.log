@@ -1,0 +1,15 @@
+[3.439s] Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/build --no-deps symlink_data
+[4.141s] running develop
+[4.571s] running egg_info
+[4.598s] writing table_description.egg-info/PKG-INFO
+[4.598s] writing dependency_links to table_description.egg-info/dependency_links.txt
+[4.599s] writing requirements to table_description.egg-info/requires.txt
+[4.599s] writing top-level names to table_description.egg-info/top_level.txt
+[4.657s] reading manifest file 'table_description.egg-info/SOURCES.txt'
+[4.658s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[4.687s] running build_ext
+[4.688s] Creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib/python3.10/site-packages/table-description.egg-link (link to .)
+[4.689s] 
+[4.689s] Installed /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description
+[4.689s] running symlink_data
+[4.775s] Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/table_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/table_description/build --no-deps symlink_data
