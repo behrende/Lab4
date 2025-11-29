@@ -1,0 +1,1 @@
+/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/ur_description/ament_cmake_environment_hooks/local_setup.bash

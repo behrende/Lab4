@@ -9,7 +9,7 @@ class TEST_VecTose3(unittest.TestCase):
         xi = np.array([1,2,3,4,5,6])
         actual = ECE569_VecTose3(xi)
         expected = np.array([[0, -3, 2, 4], [3, 0, -1, 5], [-2, 1, 0, 6], [0, 0, 0, 0]])
-        self.assertTrue(np.allclose(actual, expected), f'Expected {expected}, got {actual}')
+        self.assertTrue(np.allclose(actual, expected), f'Expected\n {expected}, \ngot\n {actual}')
 
 class TEST_se3ToVec(unittest.TestCase):
 
@@ -17,7 +17,7 @@ class TEST_se3ToVec(unittest.TestCase):
         se3mat = np.array([[0, -3, 2, 4], [3, 0, -1, 5], [-2, 1, 0, 6], [0, 0, 0, 0]])
         actual = ECE569_se3ToVec(se3mat)
         expected = np.array([1,2,3,4,5,6])
-        self.assertTrue(np.allclose(actual, expected), f'Expected {expected}, got {actual}')
+        self.assertTrue(np.allclose(actual, expected), f'Expected\n {expected}, \ngot\n {actual}')
 
 class TEST_MatrixLog6(unittest.TestCase):
 
@@ -25,7 +25,7 @@ class TEST_MatrixLog6(unittest.TestCase):
         T = np.eye(4)
         actual = ECE569_MatrixLog6(T)
         expected = np.zeros((4,4))
-        self.assertTrue(np.allclose(actual, expected), f'Expected {expected}, got {actual}')
+        self.assertTrue(np.allclose(actual, expected), f'Expected\n {expected}, \ngot\n {actual}')
 
     def test_nonidentity(self):
         T = np.array([[1, 0,  0, 0],
@@ -34,7 +34,7 @@ class TEST_MatrixLog6(unittest.TestCase):
                       [0, 0,  0, 1]])
         actual = ECE569_MatrixLog6(T)
         expected = np.array([[0, 0, 0, 0], [0, 0, -np.pi/2, 2.3562], [0, np.pi/2, 0, 2.3562], [0, 0, 0, 0]])
-        self.assertTrue(np.allclose(actual, expected), f'Expected {expected}, got {actual}')
+        self.assertTrue(np.allclose(actual, expected), f'Expected\n {expected}, \ngot\n {actual}')
 
 class TEST_MatrixExp6(unittest.TestCase):
 
@@ -42,13 +42,13 @@ class TEST_MatrixExp6(unittest.TestCase):
         se3mat = np.array([[0, 0, 0, 1], [0, 0, 0, 2], [0, 0, 0, 3], [0, 0, 0, 0]])
         actual = ECE569_MatrixExp6(se3mat)
         expected = np.array([[1, 0, 0, 1], [0, 1, 0, 2], [0, 0, 1, 3], [0, 0, 0, 1]])
-        self.assertTrue(np.allclose(actual, expected), f'Expected {expected}, got {actual}')
+        self.assertTrue(np.allclose(actual, expected), f'Expected\n {expected}, \ngot\n {actual}')
 
     def test_nonzero(self):
         se3mat = np.array([[0, 0, 0, 0], [0, 0, -np.pi/2, 2.3562], [0, np.pi/2, 0, 2.3562], [0, 0, 0, 0]])
         actual = ECE569_MatrixExp6(se3mat)
         expected = np.array([[1, 0, 0, 0], [0, 0, -1, 0], [0, 1, 0, 3], [0, 0, 0, 1]])
-        self.assertTrue(np.allclose(actual, expected), f'Expected {expected}, got {actual}')
+        self.assertTrue(np.allclose(actual, expected), f'Expected\n {expected}, \ngot\n {actual}')
 
 class TEST_Adjoint(unittest.TestCase):
 
@@ -64,7 +64,7 @@ class TEST_Adjoint(unittest.TestCase):
                              [0, 0,  3, 1, 0,  0], 
                              [3, 0,  0, 0, 0, -1], 
                              [0, 0,  0, 0, 1,  0]])
-        self.assertTrue(np.allclose(actual, expected), f'Expected {expected}, got {actual}')
+        self.assertTrue(np.allclose(actual, expected), f'Expected\n {expected}, \ngot\n {actual}')
 
 
 

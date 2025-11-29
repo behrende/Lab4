@@ -1,0 +1,26 @@
+[2.455s] Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/build --no-deps symlink_data
+[2.958s] running develop
+[3.394s] running egg_info
+[3.394s] creating py_joint_pub.egg-info
+[3.429s] writing py_joint_pub.egg-info/PKG-INFO
+[3.429s] writing dependency_links to py_joint_pub.egg-info/dependency_links.txt
+[3.429s] writing entry points to py_joint_pub.egg-info/entry_points.txt
+[3.430s] writing requirements to py_joint_pub.egg-info/requires.txt
+[3.430s] writing top-level names to py_joint_pub.egg-info/top_level.txt
+[3.431s] writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[3.508s] reading manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[3.508s] writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[3.550s] running build_ext
+[3.550s] Creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/python3.10/site-packages/py-joint-pub.egg-link (link to .)
+[3.550s] Installing csv script to /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/py_joint_pub
+[3.550s] 
+[3.550s] Installed /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub
+[3.550s] running symlink_data
+[3.550s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/ament_index
+[3.550s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/ament_index/resource_index
+[3.550s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/ament_index/resource_index/packages
+[3.551s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/resource/py_joint_pub -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/ament_index/resource_index/packages
+[3.551s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/package.xml -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub
+[3.551s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/resource/ldihel.csv -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub
+[3.551s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/resource/ldihel_bonus.csv -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/share/py_joint_pub
+[3.656s] Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/py_joint_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/py_joint_pub/build --no-deps symlink_data

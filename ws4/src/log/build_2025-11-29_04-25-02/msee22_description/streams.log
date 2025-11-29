@@ -1,0 +1,31 @@
+[2.878s] Invoking command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/build --no-deps symlink_data
+[3.543s] running develop
+[4.000s] running egg_info
+[4.000s] creating msee22_description.egg-info
+[4.032s] writing msee22_description.egg-info/PKG-INFO
+[4.032s] writing dependency_links to msee22_description.egg-info/dependency_links.txt
+[4.033s] writing requirements to msee22_description.egg-info/requires.txt
+[4.033s] writing top-level names to msee22_description.egg-info/top_level.txt
+[4.033s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[4.083s] reading manifest file 'msee22_description.egg-info/SOURCES.txt'
+[4.084s] writing manifest file 'msee22_description.egg-info/SOURCES.txt'
+[4.107s] running build_ext
+[4.107s] Creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib/python3.10/site-packages/msee22-description.egg-link (link to .)
+[4.108s] 
+[4.108s] Installed /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description
+[4.109s] running symlink_data
+[4.109s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/ament_index
+[4.109s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/ament_index/resource_index
+[4.109s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/ament_index/resource_index/packages
+[4.109s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/resource/msee22_description -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/ament_index/resource_index/packages
+[4.109s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/package.xml -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description
+[4.109s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/launch
+[4.109s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/launch/view_room.launch.py -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/launch
+[4.110s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/launch/move_robot.launch.py -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/launch
+[4.110s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/rviz
+[4.110s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/rviz/msee22.rviz -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/rviz
+[4.110s] creating /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/urdf
+[4.110s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/urdf/inertials.xacro -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/urdf
+[4.110s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/urdf/msee22.urdf.xacro -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/urdf
+[4.110s] symbolically linking /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/urdf/materials.xacro -> /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/share/msee22_description/urdf
+[4.186s] Invoked command in '/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description' returned '0': PYTHONPATH=/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/install/msee22_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/epbehren/purdue/ece569-fall2025/Lab4/ws4/src/build/msee22_description/build --no-deps symlink_data
