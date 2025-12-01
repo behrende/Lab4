@@ -581,9 +581,9 @@ def main():
 
     # TODO: replace T, xd, yd with your our lissajous curve
     T = np.pi
-    t = np.linspace(-T, 0, 100)
+    t = np.linspace(-T, 0, 100) 
 
-    radius = 0.15
+    radius = 0.10
 
     #Spiral Smiley Face Lissajous
 
@@ -591,19 +591,21 @@ def main():
     yd_smile = -0.1+ radius * (np.sin(t))
 
     #Spiral Eyes
-    theta = np.linspace(0,4*T,100)
+    theta = np.linspace(0,4*T,40)
     R_Theta = 0.01*theta
     xd_eye = R_Theta * np.cos(theta) + (0.2)*theta
     yd_eye = R_Theta * np.sin(theta) + (0.2)*theta
     
-    xd = np.concatenate([xd_smile,xd_eye,-xd_eye])
-    yd = np.concatenate([yd_smile,yd_eye,yd_eye])
-
+    #xd = np.concatenate([xd_smile,xd_eye,-xd_eye])
+    #yd = np.concatenate([yd_smile,yd_eye,yd_eye])
 
     # calculate the arc length
     d = 0
     for i in range(1, len(t)):
-        d += np.sqrt((xd[i]-xd[i-1])**2+(yd[i]-yd[i-1])**2)
+        d_s += np.sqrt((xd_smile[i]-xd_smile[i-1])**2+(yd_smile[i]-yd_smile[i-1])**2)
+
+    for i in range(1, len(t)):
+        d_e += np.sqrt((xd_eye[i]-xd_eye[i-1])**2+(yd_eye[i]-yd_eye[i-1])**2)
         
     # TODO: replace tfinal with your code
     #Replaced with desmos measurement. 
@@ -611,49 +613,9 @@ def main():
     # calculate average velocity
     c = d/tfinal
 
-    
-    # forward euler to calculate alpha
-    dt = 0.002
-    t = np.arange(0, tfinal, dt)
-    alpha = np.zeros(len(t))
-    for i in range(1,len(t)):
-        v_alpha = np.sqrt(dx_a**2 + dy_a**2)
-    
-        v_desired = c*trapezoid(t[i-1],tfinal, 0.1*tfinal)
 
-        alpha[i] = alpha[i-1] + (v_desired/v_alpha) * dt
- 
-    # plot alpha vs t
-    plt.plot(t, alpha,'b-',label='alpha')
-    plt.plot(t, np.ones(len(t))*T, 'k--',label='T (period)')
-    plt.xlabel('t')
-    plt.ylabel('alpha')
-    plt.title('alpha vs t')
-    plt.legend()
-    plt.grid()
-    plt.show()
 
-    # TODO: repalce with your own lissaous curve
-    # rescale our trajectory with alpha
-    x = A*np.sin(a*alpha)
-    y = B*np.sin(b*alpha)
-
-    # calculate velocity
-    xdot = np.diff(x)/dt
-    ydot = np.diff(y)/dt
-    v = np.sqrt(xdot**2 + ydot**2)
-
-    # plot velocity vs t
-    plt.plot(t[1:], v, 'b-',label='velocity')
-    plt.plot(t[1:], np.ones(len(t[1:]))*c, 'k--',label='average velocity')
-    plt.plot(t[1:], np.ones(len(t[1:]))*0.25, 'r--',label='velocity limit')
-    plt.xlabel('t')
-    plt.ylabel('velocity')
-    plt.title('velocity vs t')
-    plt.legend()
-    plt.grid()
-    plt.show()
-
+   
     ### Step 2: Forward Kinematics
     L1 = 0.2435
     L2 = 0.2132
@@ -695,13 +657,18 @@ def main():
     print(f'T0_diff: {T0_diff}')
     T0 = T0_body
 
-    # calculate Tsd for each time step
+    # calculate Tsd for each time step smile
     Tsd = np.zeros((4, 4, len(t)))
     for i in range(len(t)):
         #Td calculated using method shown in lab. 
-        Td = ECE569_RpToTrans(np.eye(3), np.array([x[i], y[i], 0]))
+        Td = ECE569_RpToTrans(np.eye(3), np.array([xd[i], yd[i], 0]))
         Tsd[:,:,i] =T0.copy() @ Td
     
+        Tsd = np.zeros((4, 4, len(t)))
+    for i in range(len(theta)):
+        #Td calculated using method shown in lab. 
+        Td_eye = ECE569_RpToTrans(np.eye(3), np.array([xd_eye[i], yd_eye[i], 0]))
+        Tsd[:,:,i] =T0.copy() @ Td
 
     # plot p(t) vs t in the {s} frame
     xs = Tsd[0, 3, :]
@@ -711,6 +678,15 @@ def main():
     ax.plot(xs, ys, zs, 'b-',label='p(t)')
     ax.plot(xs[0], ys[0], zs[0], 'go',label='start')
     ax.plot(xs[-1], ys[-1], zs[-1], 'rx',label='end')
+
+    xs_eye = Tsd[0, 3, :]
+    ys_eye = Tsd[1, 3, :]
+    zs_eye = Tsd[2, 3, :]
+    ax.plot(xs_eye, ys_eye, zs_eye, 'b-',label='p(t)')
+    ax.plot(xs_eye[0], ys_eye[0], zs_eye[0], 'go',label='start')
+    ax.plot(xs_eye[-1], ys_eye[-1], zs_eye[-1], 'rx',label='end')
+
+
     ax.set_title('Trajectory in s frame')
     ax.set_xlabel('x (m)')
     ax.set_ylabel('y (m)')
